@@ -68,8 +68,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/israel-unity-government-talks-stall-what-happens-now</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/iran-used-starlink-in-attacks-on-us-forces-report</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <news:news>
@@ -77,13 +77,13 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T23:16:41.455308+00:00</news:publication_date>
-      <news:title>Israel unity government talks stall: What happens now?</news:title>
+      <news:publication_date>2026-11-29T05:14:04.644025+00:00</news:publication_date>
+      <news:title>Iran used Starlink in attacks on U.S. forces: report</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/delimitation-bill-highlights-the-number-850-represents-murder-of-democracy-says-rahul-dmk-announces-support-for-centres-proposal</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/delimitation-bill-live-rahul-calls-850-seats-murder-of-democracy-shiv-sena-ubt-mps-to-discuss-bill-in-delhi</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <news:news>
@@ -91,13 +91,27 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T23:16:41.324590+00:00</news:publication_date>
-      <news:title>Delimitation Bill highlights: &#x27;The number 850 represents murder of democracy,&#x27; says Rahul; DMK announces support for Centre&#x27;s proposal</news:title>
+      <news:publication_date>2026-11-29T05:14:04.477873+00:00</news:publication_date>
+      <news:title>Delimitation Bill Live: Rahul calls 850 seats ‘murder of democracy’, Shiv Sena UBT MPs to discuss Bill in Delhi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/business/indias-november-market-surge-comes-with-big-dose-of-caution-from-options-traders</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T05:14:04.161833+00:00</news:publication_date>
+      <news:title>India’s November market surge comes with big dose of caution from options traders</news:title>
     </news:news>
   </url>
   <url>
     <loc>https://digital.aaradhyaenertech.com/news/business/india-sees-robust-growth-momentum-flags-el-nino-west-asia-risks</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <news:news>
@@ -105,7 +119,7 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-28T23:16:40.986808+00:00</news:publication_date>
+      <news:publication_date>2026-11-29T05:14:04.009278+00:00</news:publication_date>
       <news:title>India sees robust growth momentum, flags El Nino, West Asia risks</news:title>
     </news:news>
   </url>
