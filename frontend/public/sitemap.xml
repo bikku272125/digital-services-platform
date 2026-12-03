@@ -68,8 +68,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/rohit-pawar-quits-ncpsp-posts-over-partys-delimitation-stand</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/indias-parliament-approves-bills-to-expand-legislatures-redraw-electoral-map</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <news:news>
@@ -77,13 +77,13 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02T14:50:01.300497+00:00</news:publication_date>
-      <news:title>Rohit Pawar quits NCP(SP) posts over party’s delimitation stand</news:title>
+      <news:publication_date>2026-12-03T19:16:10.715225+00:00</news:publication_date>
+      <news:title>India&#x27;s parliament approves bills to expand legislatures, redraw electoral map</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/special-parliament-session-on-delimitation-live-we-have-arrived-at-a-pivotal-moment-for-womens-empowerment-says-pm-modi-in-rajya-sabha</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/delimitation-bill-modi-shah-hijacked-democracy-says-rahul</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <news:news>
@@ -91,8 +91,36 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02T14:50:01.148732+00:00</news:publication_date>
-      <news:title>Special Parliament session on delimitation LIVE: We have arrived at a pivotal moment for women&#x27;s empowerment, says PM Modi in Rajya Sabha</news:title>
+      <news:publication_date>2026-12-03T19:16:10.616586+00:00</news:publication_date>
+      <news:title>Delimitation Bill: Modi, Shah hijacked democracy, says Rahul</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/business/tata-sons-creates-a-taskforce-to-list-in-the-second-half-of-2027</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:16:10.442942+00:00</news:publication_date>
+      <news:title>Tata Sons creates a taskforce to list in the second half of 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/business/jensen-huang-testimony-live-updates-nvidia-ceo-says-he-didnt-disclose-sexual-relationship-with-alice-huang</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:16:10.344640+00:00</news:publication_date>
+      <news:title>Jensen Huang testimony live updates: Nvidia CEO says he didn’t disclose sexual relationship with Alice Huang</news:title>
     </news:news>
   </url>
   <url>
