@@ -68,62 +68,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/pakistan-militants-storm-mining-project-and-take-foreign-hostages</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <news:news>
-      <news:publication>
-        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T05:29:37.695567+00:00</news:publication_date>
-      <news:title>Pakistan: Militants storm mining project and take foreign hostages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <news:news>
-      <news:publication>
-        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T05:29:37.426740+00:00</news:publication_date>
-      <news:title>Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://digital.aaradhyaenertech.com/news/business/bland-times-for-indias-spicejet-airline-halts-flights-over-cash-woes</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <news:news>
-      <news:publication>
-        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T05:29:36.976974+00:00</news:publication_date>
-      <news:title>Bland times for India&#x27;s SpiceJet: Airline halts flights over cash woes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://digital.aaradhyaenertech.com/news/business/gold-price-over-130-lakh-how-rbis-interest-rate-hike-impacts-gold-cost-check-other-factors-affecting-precious-metal</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <news:news>
-      <news:publication>
-        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T05:29:36.575747+00:00</news:publication_date>
-      <news:title>Gold price over ₹1.30 lakh: How RBI&#x27;s interest rate hike impacts gold cost; check other factors affecting precious metal</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://digital.aaradhyaenertech.com/blog/trending-news/indias-clean-energy-smart-grid-expansion</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
