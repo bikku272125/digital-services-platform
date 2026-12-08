@@ -68,6 +68,48 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/publish-in-pak-newspapers-2611-mastermind-hafiz-saeed-declared-fugitive</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T22:59:09.537499+00:00</news:publication_date>
+      <news:title>&#x27;Publish In Pak Newspapers&#x27;: 26/11 Mastermind Hafiz Saeed Declared Fugitive</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/no-hunting-of-elusive-tiger-without-tranquilisation-efforts-madras-high-court-to-tamil-nadu-forest-department</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T22:59:09.373691+00:00</news:publication_date>
+      <news:title>No hunting of elusive tiger without tranquilisation efforts: Madras High Court to Tamil Nadu forest department</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/business/indian-carrier-spicejets-auditor-quits-flights-grounded-as-iran-war-takes-a-toll</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T22:59:09.064475+00:00</news:publication_date>
+      <news:title>Indian carrier SpiceJet&#x27;s auditor quits, flights grounded as Iran war takes a toll</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://digital.aaradhyaenertech.com/blog/trending-news/indias-clean-energy-smart-grid-expansion</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
