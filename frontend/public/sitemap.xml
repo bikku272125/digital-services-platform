@@ -68,20 +68,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/ipl-2027-auction-live-updates-player-squad-lists</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <news:news>
-      <news:publication>
-        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:20:41.866727+00:00</news:publication_date>
-      <news:title>IPL 2027 Auction: Live updates, player &amp; squad lists</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://digital.aaradhyaenertech.com/blog/trending-news/indias-clean-energy-smart-grid-expansion</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
