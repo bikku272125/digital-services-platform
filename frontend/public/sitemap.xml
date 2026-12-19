@@ -68,6 +68,34 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/sonia-gandhi-booked-over-alleged-fraudulent-inclusion-of-name-in-1980-voter-list-fir-registered</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:50:13.889077+00:00</news:publication_date>
+      <news:title>Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:50:13.791303+00:00</news:publication_date>
+      <news:title>Grief and anger mount as death toll rises to 50 in India mine blast</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://digital.aaradhyaenertech.com/blog/trending-news/indias-clean-energy-smart-grid-expansion</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
