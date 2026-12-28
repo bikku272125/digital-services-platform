@@ -68,8 +68,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/lok-sabha-to-take-up-tribal-rights-debate-on-december-28-bjp-issues-three-line-whip</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/police-officer-shot-dead-in-bangladesh-ahead-of-sheikh-hasinas-planned-homecoming</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <news:news>
@@ -77,8 +77,36 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-27T21:50:50.392830+00:00</news:publication_date>
-      <news:title>Lok Sabha to take up tribal rights debate on December 28; BJP issues three-line whip</news:title>
+      <news:publication_date>2026-12-28T04:27:21.366702+00:00</news:publication_date>
+      <news:title>Police officer shot dead in Bangladesh ahead of Sheikh Hasina’s planned homecoming</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/bangladesh-remains-tense-ahead-of-sheikh-hasinas-planned-return-live</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:27:21.012131+00:00</news:publication_date>
+      <news:title>Bangladesh remains tense ahead of Sheikh Hasina’s planned return | LIVE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/business/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:27:20.510759+00:00</news:publication_date>
+      <news:title>Axis Bank says it detected cybersecurity incident but no impact on operations</news:title>
     </news:news>
   </url>
   <url>
