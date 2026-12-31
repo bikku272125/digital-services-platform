@@ -68,20 +68,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/andhra-student-found-murdered-in-jnu-hostel-room-no-weapon-recovered-police-probe-circumstances</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <news:news>
-      <news:publication>
-        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T04:48:04.406132+00:00</news:publication_date>
-      <news:title>Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://digital.aaradhyaenertech.com/news/trending-news/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -91,12 +77,12 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T04:48:04.258113+00:00</news:publication_date>
+      <news:publication_date>2026-12-31T13:48:51.024608+00:00</news:publication_date>
       <news:title>Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/business/zoho-confirms-hackers-stole-customer-data-after-compromising-two-employee-accounts</loc>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/jk-avalanche-live-31-people-dead-25-missing-rescue-efforts-continue-in-gurez</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -105,12 +91,12 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T04:48:03.920373+00:00</news:publication_date>
-      <news:title>Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</news:title>
+      <news:publication_date>2026-12-31T13:48:50.892047+00:00</news:publication_date>
+      <news:title>J&amp;K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/business/japans-smfg-to-get-control-of-yes-bank-in-57-billion-deal</loc>
+    <loc>https://digital.aaradhyaenertech.com/news/business/indias-post-covid-gdp-growth-average-revised-to-112-up-from-86</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -119,8 +105,22 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T04:48:03.830237+00:00</news:publication_date>
-      <news:title>Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal</news:title>
+      <news:publication_date>2026-12-31T13:48:50.761275+00:00</news:publication_date>
+      <news:title>India&#x27;s Post-Covid GDP Growth Average Revised To 11.2%, Up From 8.6%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/business/indian-shares-rise-in-years-last-session-register-first-annual-loss-since-2015</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:48:50.646593+00:00</news:publication_date>
+      <news:title>Indian shares rise in year&#x27;s last session; register first annual loss since 2015</news:title>
     </news:news>
   </url>
   <url>
