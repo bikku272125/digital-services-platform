@@ -68,7 +68,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran</loc>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/out-with-family-indian-man-drowns-at-melbourne-beach-relatives-seek-help</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -77,12 +77,12 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T05:04:02.022605+00:00</news:publication_date>
-      <news:title>Oil prices spike after reports Trump considering new strikes on Iran</news:title>
+      <news:publication_date>2027-01-01T14:25:03.681275+00:00</news:publication_date>
+      <news:title>Out With Family, Indian Man Drowns At Melbourne Beach. Relatives Seek Help</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://digital.aaradhyaenertech.com/news/trending-news/at-least-60-dead-after-avalanche-buries-kashmir-village</loc>
+    <loc>https://digital.aaradhyaenertech.com/news/trending-news/jk-avalanche-live-updates-army-team-finds-another-avalanche-hit-village-in-gurez-13-bodies-found</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -91,8 +91,22 @@
         <news:name>Aaradhya Enertech Digital Intelligence</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T05:04:01.885927+00:00</news:publication_date>
-      <news:title>At least 60 dead after avalanche buries Kashmir village</news:title>
+      <news:publication_date>2027-01-01T14:25:03.555734+00:00</news:publication_date>
+      <news:title>J&amp;K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://digital.aaradhyaenertech.com/news/business/gst-collections-surge-24-to-rs-216-lakh-crore-in-december</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>Aaradhya Enertech Digital Intelligence</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:25:03.477523+00:00</news:publication_date>
+      <news:title>GST collections surge 24% to Rs 2.16 lakh crore in December</news:title>
     </news:news>
   </url>
   <url>
